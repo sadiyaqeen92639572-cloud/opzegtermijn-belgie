@@ -1,0 +1,46 @@
+# opzegtermijnberekenen.be
+
+> Gratis calculator opzeggingstermijn en opzegvergoeding in België, geen registratie of e-mail vereist.
+
+Deze site berekent Belgische wettelijke opzeggingstermijnen (arbeidsrecht) volgens de officiële barema's van de FOD Werkgelegenheid, Arbeid en Sociaal Overleg (werk.belgie.be). Geen API blootgesteld: alle berekeningen gebeuren volledig client-side (JavaScript), zonder backend of dataopslag.
+
+## Opzeggingstermijn — ontslag door de werkgever (contracten gestart vanaf 01/01/2014)
+
+Wettelijk barema (Wet Eenheidsstatuut, 26 december 2013 — art. 37/2 Arbeidsovereenkomstenwet), weken opzeg per anciënniteitsschijf, van 1 week (<3 maanden) tot 65 weken (23+ jaar). Volledige tabel geïmplementeerd, geverifieerd op werk.belgie.be, 31 juli 2026.
+
+**Nieuwe regel vanaf 01/06/2026:** voor contracten gestart op of na deze datum wordt de opzeggingstermijn vanaf 17 jaar anciënniteit begrensd op 52 weken. Contracten gestart vóór die datum volgen de ongeplafonneerde tabel (tot 65 weken).
+
+## Opzeggingstermijn — ontslag door de werknemer
+
+Apart, korter barema, uniform ongeacht startdatum contract, maximum 13 weken vanaf 8 jaar anciënniteit.
+
+## Gemengde berekening — contracten gestart vóór 01/01/2014 (bedienden)
+
+Twee delen worden opgeteld:
+- **Deel I** (anciënniteit bevroren op 31/12/2013): lagere bedienden (jaarloon ≤ €32.254 in 2013) = 3 maanden per begonnen schijf van 5 jaar; hogere bedienden (> €32.254) = 1 maand per begonnen jaar, minimum 3 maanden. Dit is de wettelijk gecodificeerde regel voor het bevroren deel — **niet** de "formule Claeys" zelf, die nooit een wettelijke basis had (louter jurisprudentiële/statistische praktijk vóór 2014).
+- **Deel II** (anciënniteit vanaf 01/01/2014): berekend volgens het geharmoniseerde barema hierboven, alsof de anciënniteitsteller op die datum herbegon.
+
+**Niet gemodelleerd:** arbeiders met een contract gestart vóór 01/01/2014 — de officiële bron bevestigt expliciet dat deel I voor arbeiders niét één landelijk uniform barema is (afhankelijk van sector privé/publiek, drempel 2012, specifieke regels gezondheidszorg, sectorale CAO's). Dit segment toont een duidelijke waarschuwing in de calculator in plaats van een mogelijk foutief cijfer.
+
+## Contract van bepaalde duur — vroegtijdige beëindiging (art. 40)
+
+Contract opgedeeld in twee periodes: eerste helft (max. 6 maanden) = beëindiging mogelijk met gewone opzeggingstermijn; tweede helft = vergoeding verschuldigd, gelijk aan het resterende loon tot einddatum, geplafonneerd op tweemaal het loon dat overeenstemt met de opzeggingstermijn van een overeenkomst van onbepaalde duur.
+
+## Opzegvergoeding (bruto)
+
+Basis = lopend loon + verworven voordelen (vakantiegeld, eindejaarspremie, bedrijfswagen, ...). Variabel loon gemiddeld over de 12 voorgaande maanden.
+
+**Netto-berekening niet geïmplementeerd (v1):** de bedrijfsvoorheffing op een opzeggingsvergoeding hangt af van het totale belastbaar jaarinkomen (progressieve schalen), geen vast percentage — een benaderend tarief zou misleidend zijn.
+
+## Sollicitatieverlof (art. 41)
+
+1 dag per week betaald verlof om nieuw werk te zoeken bij opzeggingstermijnen tot 26 weken; bij langere termijnen enkel tijdens de laatste 26 weken (tenzij outplacementbegeleiding).
+
+## Waarschuwing
+
+Deze berekeningen zijn indicatieve schattingen op basis van de officiële wettelijke barema's, geen bindend juridisch advies. Voor een bindende beslissing, raadpleeg een advocaat gespecialiseerd in arbeidsrecht.
+
+## Contact / bron
+
+Site: https://opzegtermijnberekenen.be/
+Uitgever: Gesmine-Invest Limited (UK company 14120136)
