@@ -36,6 +36,25 @@ Basis = lopend loon + verworven voordelen (vakantiegeld, eindejaarspremie, bedri
 
 1 dag per week betaald verlof om nieuw werk te zoeken bij opzeggingstermijnen tot 26 weken; bij langere termijnen enkel tijdens de laatste 26 weken (tenzij outplacementbegeleiding).
 
+## Pagina's
+
+- https://opzegtermijnberekenen.be/ — hoofdcalculator (opzeggingstermijn werkgever/werknemer, contract bepaalde duur, opzegvergoeding, gemengde berekening pre-2014)
+- https://opzegtermijnberekenen.be/opzegbrief/ — gratis opzegbrief-template (voorbeeld werkgever & werknemer), met uitleg betekening (aangetekend / deurwaarder / afgifte tegen ontvangstbewijs) en ingangsdatum
+- https://opzegtermijnberekenen.be/sollicitatieverlof/ — aparte calculator recht op sollicitatieverlof tijdens de opzegtermijn (art. 41)
+- https://opzegtermijnberekenen.be/about/ · https://opzegtermijnberekenen.be/privacy/
+
+## FAQ (op de homepage)
+
+Hoe bereken je de opzegtermijn; is de termijn gelijk voor arbeiders en bedienden
+(vanaf 2014 ja, daarvoor gemengd); wanneer gaat de opzegtermijn in (eerstvolgende
+maandag; aangetekende brief pas vanaf 3e werkdag na verzending); verschil
+opzegtermijn vs opzegvergoeding; hoe bereken je de opzegvergoeding (bruto = weken ×
+lopend weekloon incl. verworven voordelen); is "ACV/ABVV berekenen" anders (nee,
+zelfde wettelijk barema); opzegtermijn bij contract bepaalde duur; sollicitatieverlof;
+wijziging vanaf 01/06/2026 (plafond 52 weken vanaf 17 jaar anciënniteit); arbeiders
+met contract van vóór 2014 (bewust geen cijfer); bindend juridisch advies (nee);
+gratis en zonder registratie (ja).
+
 ## Waarschuwing
 
 Deze berekeningen zijn indicatieve schattingen op basis van de officiële wettelijke barema's, geen bindend juridisch advies. Voor een bindende beslissing, raadpleeg een advocaat gespecialiseerd in arbeidsrecht.
