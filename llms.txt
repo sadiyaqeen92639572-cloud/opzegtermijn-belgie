@@ -6,9 +6,9 @@ Deze site berekent Belgische wettelijke opzeggingstermijnen (arbeidsrecht) volge
 
 ## Opzeggingstermijn — ontslag door de werkgever (contracten gestart vanaf 01/01/2014)
 
-Wettelijk barema (Wet Eenheidsstatuut, 26 december 2013 — art. 37/2 Arbeidsovereenkomstenwet), weken opzeg per anciënniteitsschijf, van 1 week (<3 maanden) tot 65 weken (23+ jaar). Volledige tabel geïmplementeerd, geverifieerd op werk.belgie.be, 31 juli 2026.
+Wettelijk barema (Wet Eenheidsstatuut, 26 december 2013 — art. 37/2 Arbeidsovereenkomstenwet), weken opzeg per anciënniteitsschijf, van 1 week (<3 maanden) tot 62 weken bij 20 jaar, daarna +1 week per bijkomend jaar zonder maximum. Volledige tabel geïmplementeerd, geverifieerd op werk.belgie.be, 6 december 2026.
 
-**Nieuwe regel vanaf 01/06/2026:** voor contracten gestart op of na deze datum wordt de opzeggingstermijn vanaf 17 jaar anciënniteit begrensd op 52 weken. Contracten gestart vóór die datum volgen de ongeplafonneerde tabel (tot 65 weken).
+**Nieuwe regel vanaf 01/06/2026:** voor contracten gestart op of na deze datum wordt de opzeggingstermijn vanaf 17 jaar anciënniteit begrensd op 52 weken. Contracten gestart vóór die datum volgen de ongeplafonneerde tabel (62 weken bij 20 jaar, +1 week per bijkomend jaar). Contracten gestart vanaf 01/08/2026: 1 week opzeg tijdens de eerste 6 maanden.
 
 ## Opzeggingstermijn — ontslag door de werknemer
 
